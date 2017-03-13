@@ -1,1 +1,1 @@
-[[Landing Page|]]
+[[Create new page|]]
