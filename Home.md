@@ -5,17 +5,17 @@
 1. [Add pages](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
 2. [Images](https://help.github.com/articles/adding-images-to-wikis/)
 3. [Adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/)
-[Sidebar](https://help.github.com/articles/creating-a-sidebar/)
-[Footer](https://help.github.com/articles/creating-a-footer/)
+4. [Sidebar](https://help.github.com/articles/creating-a-sidebar/)
+5. [Footer](https://help.github.com/articles/creating-a-footer/)
 
 ### meta
--[Search a wiki](https://help.github.com/articles/searching-wikis/)
--[Viewing a wiki's history of changes](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes/)
+- [Search a wiki](https://help.github.com/articles/searching-wikis/)
+- [Viewing a wiki's history of changes](https://help.github.com/articles/viewing-a-wiki-s-history-of-changes/)
 [https://github.com/github/markup](https://github.com/github/markup)
 
 ### mediawiki
-+[Supported MediaWiki formats](https://help.github.com/articles/supported-mediawiki-formats/)
-+[mediawiki Formatting](https://www.mediawiki.org/wiki/Help:Formatting)
++ [Supported MediaWiki formats](https://help.github.com/articles/supported-mediawiki-formats/)
++ [mediawiki Formatting](https://www.mediawiki.org/wiki/Help:Formatting)
 
 
 
