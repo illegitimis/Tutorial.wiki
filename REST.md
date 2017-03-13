@@ -10,11 +10,10 @@
 ## Books
 + [**Architectural Styles and the Design of Network-based Software Architectures**](http://www.ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf), [_Roy Thomas Fielding_](http://www.ics.uci.edu/%7Efielding/), 2000, [_also html_](http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm) 
 + [**Richardson Maturity Model**, steps toward the glory of REST](http://martinfowler.com/articles/richardsonMaturityModel.html), _Martin Fowler_, 2010
-+ [**Restful** Web Services](https://www.crummy.com/writing/RESTful-Web-Services/RESTful_Web_Services.pdf), Leonard Richardson & Sam Ruby, 2007
++ [**Restful** Web Services](https://www.crummy.com/writing/RESTful-Web-Services/RESTful_Web_Services.pdf), Leonard Richardson & Sam Ruby, 2007, [source code](http://restinpractice.com/book/sourcecode.html)
 + [REST in Practice: Hypermedia and Systems Architecture](http://www.seoexpertcompany.com/aa.php?isbn=ISBN:9780596805821&name=REST_in_Practice), Webber, Parastatidis, Robinson, 2010 (google book)
 + [**RESTful Service Best Practices**/_Recommendations for Creating Web Services_](http://www.restapitutorial.com/media/RESTful_Best_Practices-v1_1.pdf)
- 
-
++ [**REST in Practice**](http://www.slideshare.net/guilhermecaelum/rest-in-practice), The slides for the REST tutorial that Ian Robinson and Jim Webber gave at QCON 
 
 ## Links
 + [**Zalando API design principles**](http://zalando.github.io/restful-api-guidelines/design-principles/DesignPrinciples.html)
