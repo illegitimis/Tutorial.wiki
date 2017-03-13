@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]]
+[[Landing Page|]]
