@@ -1,11 +1,20 @@
 ## Principles
 1. An important principle for (RESTful) API design and usage is Postel's Law, aka the [Robustness Principle](https://en.wikipedia.org/wiki/Robustness_principle) (_RFC 1122_): “**Be liberal in what you accept, be conservative in what you send**.” 
 2. [REST APIs must be hypertext-driven](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven) 
-3. 
+3. Resource-Oriented Architecture (ROA) Representational State Transfer, or REST 
+4. SOAP, WSDL, and the WS-* stack = Big web services. _Big Web Services don’t expose resources_. The Web is based on URIs and links, but a typical Big Web Service exposes one URI and zero links.
+5. [HATEOAS](https://www.crummy.com/writing/speaking/2008-QCon/act2.html) hypermedia-as-the-engine-of-application-state 
+
+ 
 
 ## Books
 + [**Architectural Styles and the Design of Network-based Software Architectures**](http://www.ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation.pdf), [_Roy Thomas Fielding_](http://www.ics.uci.edu/%7Efielding/), 2000, [_also html_](http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm) 
 + [**Richardson Maturity Model**, steps toward the glory of REST](http://martinfowler.com/articles/richardsonMaturityModel.html), _Martin Fowler_, 2010
++ [**Restful** Web Services](https://www.crummy.com/writing/RESTful-Web-Services/RESTful_Web_Services.pdf), Leonard Richardson & Sam Ruby, 2007
++ [REST in Practice: Hypermedia and Systems Architecture](http://www.seoexpertcompany.com/aa.php?isbn=ISBN:9780596805821&name=REST_in_Practice), Webber, Parastatidis, Robinson, 2010 (google book)
++ [**RESTful Service Best Practices**/_Recommendations for Creating Web Services_](http://www.restapitutorial.com/media/RESTful_Best_Practices-v1_1.pdf)
+ 
+
 
 ## Links
 + [**Zalando API design principles**](http://zalando.github.io/restful-api-guidelines/design-principles/DesignPrinciples.html)
