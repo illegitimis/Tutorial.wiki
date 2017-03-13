@@ -16,16 +16,13 @@ RP = relying party = app that outsources its authentication function to an IDP
 
 JWT = json web token = data structures with signatures 
 
- 
+> From <http://openid.net/connect/faq/>  
 
-From <http://openid.net/connect/faq/>  
-
- 
 
 OpenID Connect is a simple identity layer that works over the top of OAuth 2.0. It uses the same underlying REST protocol, but adds consistency and additional security on top of the OAuth protocol.  
 
 OAuth 2.0 _is _fundamentally _an authorisation protocol_, _not an authentication protocol _
 
- 
+> From <http://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/>  
 
-From <http://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/>  
+![sequence diagram](https://1drv.ms/i/s!As0cxZAk26SzjMAaEByL2Qz0DLP5LA)
