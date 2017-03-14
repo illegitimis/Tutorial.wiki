@@ -1,14 +1,24 @@
 # Delegates
 
-## 1. Framework
-`public delegate bool Predicate<in T>(T obj);`
+## 1. Multicast
+Derive from a base type called `MulticastDelegate`. As the name suggests, this means delegates can refer to more than one method. The multicast feature is available through the `Delegate` class’s static `Combine` method.
+    
+    public static Delegate Combine(Delegate a,Delegate b)
+    public static Delegate Remove(Delegate source, Delegate value)
 
-The angle brackets indicate that this is a generic type with a single _contravariant_ type argument T, and the
-method signature has a single parameter of that type. You can use the new keyword to create a delegate, it needs a method with a bool return type.
+Or use addition and subtraction operators, delegate combine=add, remove=subtract.
 
-`public delegate void Action<in T1, in T2 >(T1 arg1, T2 arg2);`
+> From <https://gist.github.com/illegitimis/ed2aae068f24835776a57f99a9792077>
 
-`public delegate TResult Func<in T1, in T2, out TResult>(T1 arg1, T2 arg2);`
+## Invocation
+
+Although delegates are special types with runtime-generated code, there is ultimately nothing magical about invoking a delegate. The call happens on the _same thread_, and _exceptions propagate_ through methods that were invoked via a delegate in exactly the same way as they would if the method were invoked directly. Invoking a delegate with a single target method works as though your code had called the target method in the conventional way. **Invoking a multicast delegate is just like calling each of its target methods in turn**.
+
+    // Invoking each delegate individually
+    foreach (Predicate<int> p in userCallbacks.GetInvocationList()) 
+    
+    // Dynamically invokes (late-bound) the method represented by the current delegate
+    public object DynamicInvoke(params object[] args ) 
 
 
 ## 2. Construction
@@ -54,3 +64,25 @@ The type parameters for the function’s parameters are all contravariant.
     Func<string, bool> f = pred; // Will fail with compiler error
 
 The lack of type compatibility between ‘compatible’ delegate types may seem odd, but structurally identical delegate types don’t necessarily have the same semantics.
+
+### anonymous function 
+as an alternative name for an inline method with a non-void return type
+an anonymous method is an inline method defined with the `delegate` keyboard
+
+    public static int GetIndexOfFirstNonEmptyBin(int[] bins) {
+        return Array.FindIndex( bins, delegate (int value) { return value > 0; } ); }
+
+### lambda expression
+other form of inline method is called a lambda expression
+
+    return Array.FindIndex( bins, value => value > 0 );
+
+## 4. Framework
+`public delegate bool Predicate<in T>(T obj);`
+
+The angle brackets indicate that this is a generic type with a single _contravariant_ type argument T, and the
+method signature has a single parameter of that type. You can use the new keyword to create a delegate, it needs a method with a bool return type.
+
+`public delegate void Action<in T1, in T2 >(T1 arg1, T2 arg2);`
+
+`public delegate TResult Func<in T1, in T2, out TResult>(T1 arg1, T2 arg2);`
