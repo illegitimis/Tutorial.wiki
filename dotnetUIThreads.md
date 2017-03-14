@@ -17,7 +17,7 @@ Managed threads happen to be backed by native threads on which the CLR piggyback
 
 Upon calling `Abort`, the CLR will throw a `ThreadAbortException` in the target thread. This is often referred to as an **asynchronous exception** because it can occur at any point in the target thread.
 
-The only altered behavior of a background thread is that _it won’t keep the process from being terminated after all foreground threads have quit_. In other words, **a foreground thread can keep a process alive until it exits**, whereas a background thread can’t. _Thread pool threads are background threads_.
+
 
 **The closest you can get to a “raw thread” is using the `Thread` class**
 
