@@ -5,6 +5,7 @@
 3. [Adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/)
 4. [Sidebar](https://help.github.com/articles/creating-a-sidebar/)
 5. [Footer](https://help.github.com/articles/creating-a-footer/)
+6. [Markdown tables generator](http://www.tablesgenerator.com/markdown_tables)
 
 ## meta
 - [Search a wiki](https://help.github.com/articles/searching-wikis/)
