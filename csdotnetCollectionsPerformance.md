@@ -14,17 +14,17 @@
 
 > From <http://geekswithblogs.net/BlackRabbitCoder/archive/2011/06/16/c.net-fundamentals-choosing-the-right-collection-class.aspx>
 
-1) {@ Dictionary<TKey, TValue> } Best for high performance lookups.
-2) {@ Dictionary<TKey, TValue> } Fastest class for associative lookups/inserts/deletes because it uses a hash table under the covers
-3) {@ Dictionary<TKey, TValue> } Because the keys are hashed, the key type should correctly implement GetHashCode() and Equals() appropriately or you should provide an external IEqualityComparer to the dictionary on construction
-4) {@ Dictionary<TKey, TValue> } The insert/delete/lookup time of items in the dictionary is amortized constant time - O(1) - which means no matter how big the dictionary gets, the time it takes to find something remains relatively constant. 
-5) {@ Dictionary<TKey, TValue> } The only downside is that the dictionary, by nature of using a hash table, is unordered, so you cannot easily traverse the items in a Dictionary in order.
-6) {@ SortedDictionary<TKey,TValue>} keeps items in order by the key,  TKey must implement IComparable<TKey>
+1) {@ Dictionary<TKey, TValue> } Best for **high performance lookups**.
+2) {@ Dictionary<TKey, TValue> } **Fastest** class for _associative lookups/inserts/deletes_ because it uses a hash table under the covers
+3) {@ Dictionary<TKey, TValue> } Because the keys are hashed, the key type _should correctly implement_ `GetHashCode()` and `Equals()` appropriately or you should provide an external `IEqualityComparer` to the dictionary on construction
+4) {@ Dictionary<TKey, TValue> } The insert/delete/lookup time of items in the dictionary is **amortized constant time** - O(1) - which means no matter how big the dictionary gets, the time it takes to find something remains relatively constant. 
+5) {@ Dictionary<TKey, TValue> } The _only downside_ is that the dictionary, by nature of using a hash table, is **unordered**, so you cannot easily traverse the items in a Dictionary in order.
+6) {@ SortedDictionary<TKey,TValue>} **keeps items in order by the key**,  `TKey` _must implement_ `IComparable<TKey>`
 7) {@ SortedDictionary<TKey,TValue>} trades lookup time for order
-8) {@ SortedDictionary<TKey,TValue>} insert, delete, lookup is logarithmic
+8) {@ SortedDictionary<TKey,TValue>} insert, delete, lookup is _logarithmic_
 9) {@ SortedDictionary<TKey,TValue>} use it when perf is not main issue, and must maintain key ordering
-10) {@ SortedDictionary<TKey,TValue>} Compromise of Dictionary speed and ordering, uses BST, binary search tree.
-11) {@ SortedDictionary<TKey,TValue>} TreeSet http://referencesource.microsoft.com/#System/compmod/system/collections/generic/sorteddictionary.cs,1a01ea5555bded49. TreeSet extends a SortedSet. Reference to parent node. Node is red black.
+10) {@ SortedDictionary<TKey,TValue>} Compromise of Dictionary speed and ordering, uses BST, **binary search tree**.
+11) {@ SortedDictionary<TKey,TValue>} `TreeSet` <http://referencesource.microsoft.com/#System/compmod/system/collections/generic/sorteddictionary.cs,1a01ea5555bded49>. `TreeSet` extends a `SortedSet`. Reference to parent node. Node is red black.
 12) {@ SortedList<TKey,TValue>} Very similar to SortedDictionary, except tree is implemented in an array, so has faster lookup on preloaded data, but slower loads.
 13) {@ SortedList<TKey,TValue>} insertions and deletions are linear - O(n) - because deleting or adding an item may involve shifting all items up or down in the list.
 14) {@ List<T>} Vector, dynamic array
