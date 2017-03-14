@@ -5,6 +5,7 @@
 *  [[Mongo|Mongo]]
 *  [[OOP|OOP]]
 *  [[OS|OS]]
+*  [[Parallelism|Parallel]]
 *  [[REST|REST]]
 *  [[SQL|SQL]]
 
