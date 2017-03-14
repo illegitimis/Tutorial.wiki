@@ -6,7 +6,7 @@
 | SortedDictionary | Sorted | No | Via Key | Key: O(log n) | O(log n) | binary search tree |
 | SortedList | Sorted | Yes | Via Key | Key: O(log n) | O(n) | array |
 | List | User has precise control over element ordering | Yes | Via Index | Index: O(1) Value: O(n) | O(n) | dynamic array |
-| LinkedList | User has precise control over element ordering | No | No | Value: O(n) | O(1) | 2lcl |
+| LinkedList | User has precise control over element ordering | No | No | Value: O(n) | O(1) | doubly-linked circular list |
 | HashSet | Unordered | Yes | Via Key | Key: O(1) | O(1) | Hash table? |
 | SortedSet | Sorted | No | Via Key | Key: O(log n) | O(log n) | BT |
 | Stack | LIFO | Yes | Only Top | Top: O(1) | O(1)* | array |
@@ -43,35 +43,34 @@
 * prefer array only when you know size fixed
 
 ### `LinkedList<T>`
-* Best for lists where inserting/deleting in middle is common and no direct access required.
+* Best for lists where inserting/deleting in middle is common and **no direct access required**.
 * basic implementation of a doubly-linked circular list.
-* use when a lot of adding and removing (over list), no indexer 
+* use when **a lot of adding and removing** (over list), _no indexer_ 
 * <http://referencesource.microsoft.com/#System/compmod/system/collections/generic/linkedlist.cs,df5a6c7b6b60da4f>
 * is a general-purpose linked list. It supports enumerators and implements the ICollection interface, consistent with other collection classes in the .NET Framework. 
 * `LinkedList<T>` provides separate nodes of type `LinkedListNode<T>`, so insertion and removal are O(1) operations. You can remove nodes and reinsert them, either in the same list or in another list, which results in no additional objects allocated on the heap. Because the list also maintains an internal count, getting the `Count` property is an O(1) operation. 
-* Because the LinkedList<T> is doubly linked, each node points forward to the `Next` node and backward to the `Previous` node. 
-* Lists that contain reference types perform better when a node and its value are created at the same time. LinkedList<T> accepts null as a valid Value property for reference types and allows duplicate values. 
+* Because the `LinkedList<T>` is doubly linked, each node points forward to the `Next` node and backward to the `Previous` node. 
+* Lists that contain reference types perform better when a node and its value are created at the same time. LinkedList<T> accepts null as a valid `Value` property for reference types and allows duplicate values. 
 * If the LinkedList<T> is empty, the `First` and `Last` properties contain null. 
 * The LinkedList<T> class does not support chaining, splitting, cycles, or other features that can leave the list in an inconsistent state. 
 * The list remains consistent on a single thread. The only multithreaded scenario supported by LinkedList<T> is multithreaded read operations. 
 
- {@ HashSet<T>}
-25) unordered collection of unique items, no duplicates
-26) useful for super-quick lookups where order is not important
-27) Unique unordered collection, like a Dictionary except key and value are same object.
-28) the type T should have a valid implementation of GetHashCode() and Equals(), or you should provide an appropriate IEqualityComparer<T> to the HashSet<T> on construction.
+### `HashSet<T>`
+* **unordered** collection of **unique** items, no duplicates
+* useful for super-quick lookups where order is not important
+* Unique unordered collection, like a Dictionary except key and value are same object.
+* the type T _should have a valid implementation_ of `GetHashCode()` and `Equals()`, _or_ you should provide an appropriate `IEqualityComparer<T>` to the HashSet<T> on construction.
+* has `int[] m_buckets` and `Slot[] m_slots`, an array-based implementation similar to `Dictionary<T>`, using a buckets array to map hash values to the Slots array. Items in the Slots array that hash to the same value are chained together through the "next" indices.
+> From <http://referencesource.microsoft.com/#System.Core/System/Collections/Generic/HashSet.cs,d0822f25708256c5>
 
-{@ SortedSet<T>} 
-29) is to HashSet<T> what the SortedDictionary<TKey,TValue> is to Dictionary<TKey,TValue>.
-30) Unique sorted collection, like SortedDictionary except key and value are same object.
-31) type T must implement IComparable<T> or you need to supply an external IComparer<T>.
+### `SortedSet<T>`
+* is to HashSet<T> what the SortedDictionary<TKey,TValue> is to Dictionary<TKey,TValue>.
+* Unique sorted collection, like SortedDictionary except key and value are same object.
+* type T must implement IComparable<T> or you need to supply an external IComparer<T>.
 
-{@ HashSet} 
-32) <http://referencesource.microsoft.com/#System.Core/System/Collections/Generic/HashSet.cs,d0822f25708256c5>
+### `Stack<T>`
+* Essentially same as List<T> except only process as LIFO
 
-{@ Stack<T>} 
-33) Essentially same as List<T> except only process as LIFO
-
-{@ Queue<T>} 
-34) Essentially same as List<T> except only process as FIFO
-35) <http://referencesource.microsoft.com/#System/compmod/system/collections/generic/stack.cs,c5371bef044c6ab6>
+### `Queue<T>`
+* Essentially same as List<T> except only process as FIFO
+* <http://referencesource.microsoft.com/#System/compmod/system/collections/generic/stack.cs,c5371bef044c6ab6>
