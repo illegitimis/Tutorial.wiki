@@ -33,7 +33,14 @@ kafka-sharp - High Performance .NET Kafka Driver
 + Whatever the industry or use case, Kafka brokers massive message streams for low-latency analysis in Enterprise Apache Hadoop.
 
 > From  [_http://hortonworks.com/apache/kafka/_](http://hortonworks.com/apache/kafka/)
++ **Apache Kafka** is an [open-source](https://en.wikipedia.org/wiki/Open_source) [message broker](https://en.wikipedia.org/wiki/Message_broker) project developed by the [Apache Software Foundation](https://en.wikipedia.org/wiki/Apache_Software_Foundation) written in [Scala](https://en.wikipedia.org/wiki/Scala_%28programming_language%29).
++ The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds. It is, in its essence, **a massively scalable pub/sub message queue** _architected as a distributed transaction log_ [2](https://en.wikipedia.org/wiki/Apache_Kafka#cite_note-2), making it highly valuable for enterprise infrastructures to **process streaming data**.
++ The design is heavily influenced by [transaction logs](https://en.wikipedia.org/wiki/Transaction_log). [3](https://en.wikipedia.org/wiki/Apache_Kafka#cite_note-3)
 
+>From [_https://en.wikipedia.org/wiki/Apache\_Kafka_](https://en.wikipedia.org/wiki/Apache_Kafka)
+
+
+***
 
 First let's review some basic messaging terminology:
 
@@ -61,27 +68,14 @@ You need to have [Gradle](http://www.gradle.org/installation) and [Java](http://
 
 > From [_https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying_](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 
-**Apache Kafka for Beginners**
+### to-do
 
-(to-do)
-
->From [_http://blog.cloudera.com/blog/2014/09/apache-kafka-for-beginners/_](http://blog.cloudera.com/blog/2014/09/apache-kafka-for-beginners/)
-
-**Apache Kafka** is an [open-source](https://en.wikipedia.org/wiki/Open_source) [message broker](https://en.wikipedia.org/wiki/Message_broker) project developed by the [Apache Software Foundation](https://en.wikipedia.org/wiki/Apache_Software_Foundation) written in [Scala](https://en.wikipedia.org/wiki/Scala_%28programming_language%29).
-
-The project aims to provide a unified, high-throughput, low-latency platform for handling real-time data feeds.
-
-It is, in its essence, **a massively scalable pub/sub message queue** _architected as a distributed transaction log_ [[2]](https://en.wikipedia.org/wiki/Apache_Kafka#cite_note-2), making it highly valuable for enterprise infrastructures to **process streaming data**.
-
-The design is heavily influenced by [transaction logs](https://en.wikipedia.org/wiki/Transaction_log). [[3]](https://en.wikipedia.org/wiki/Apache_Kafka#cite_note-3)
-
-_From &lt;_ [_https://en.wikipedia.org/wiki/Apache\_Kafka_](https://en.wikipedia.org/wiki/Apache_Kafka)_&gt;_
+[Apache Kafka for Beginners](http://blog.cloudera.com/blog/2014/09/apache-kafka-for-beginners/)
 
 
 
 
-
-**What Kafka Does**
+## What Kafka Does
 
 Apache Kafka supports a wide range of use cases as a general-purpose messaging system for scenarios where high throughput, reliable delivery, and horizontal scalability are important. Apache Storm and Apache HBase both work very well in combination with Kafka. Common use cases include:
 
