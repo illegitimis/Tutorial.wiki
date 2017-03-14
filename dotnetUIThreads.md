@@ -37,3 +37,4 @@ The only altered behavior of a background thread is that _it won’t keep the pr
 ### WPF
 This pattern isn’t limited to Windows Forms. The specific way to check the current thread and use the UI thread may vary depending on the type of application you’re using. (WPF) uses `Dispatcher.CheckAccess` and `Dispatcher.Invoke`.
 
+PostSharp has `UIThread, WorkerThread  : MethodInterceptionAspect`
