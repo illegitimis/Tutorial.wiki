@@ -3,11 +3,11 @@
 1. [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 2. [Markdown tables generator](http://www.tablesgenerator.com/markdown_tables)
 3. [Word to Markdown Converter](http://word-to-markdown.herokuapp.com/)
-[Adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/)
 4. [Sidebar](https://help.github.com/articles/creating-a-sidebar/)
 5. [Footer](https://help.github.com/articles/creating-a-footer/)
 6. [Images](https://help.github.com/articles/adding-images-to-wikis/)
 7. [Add pages](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
+8. [Adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally/)
 
 ## meta
 - [Search a wiki](https://help.github.com/articles/searching-wikis/)
