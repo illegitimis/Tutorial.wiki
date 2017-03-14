@@ -1,7 +1,7 @@
 # Andrei Popescu Documentation Landing Page
 
 *  [[ASP|ASP]]
-*  [[C#/.Net|C#/.Net]]
+*  [[C#/.Net|csdotnet]]
 *  [[Mongo|Mongo]]
 *  [[OS|OS]]
 *  [[REST|REST]]
