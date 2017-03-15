@@ -3,6 +3,7 @@
 1. [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 2. [Markdown tables generator](http://www.tablesgenerator.com/markdown_tables)
 3. [Word to Markdown Converter](http://word-to-markdown.herokuapp.com/)
+4. [html2md](https://domchristie.github.io/to-markdown/)
 4. [Sidebar](https://help.github.com/articles/creating-a-sidebar/)
 5. [Footer](https://help.github.com/articles/creating-a-footer/)
 6. [Images](https://help.github.com/articles/adding-images-to-wikis/)
