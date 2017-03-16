@@ -1,8 +1,10 @@
+# Co/Contra Variance
+
 Generic types have special rules for type compatibility, referred to as covariance and contravariance. These rules determine whether _references of certain generic types are implicitly convertible to one another_ when _implicit conversions exist between their type arguments_. 
 
 + generic covariance, introduced in C# 4.0. 
 + delegate variance introduced in 3.0 
-# Co/Contra Variance
+
 If a generic parameter is used only in _input positions_, it becomes **contravariant** (in), and when it only occurs in _output positions_, it becomes **covariant** (out). 
 
 For this reason, the language requires you to be explicit about the intended variance annotation. _If no variance modifier is present, the type parameter will be treated as invariant_ (just as it was before C# 4.0).
@@ -60,3 +62,27 @@ daca permut tipurile parametrilor => compile error delegate definition
     delegate void KeyPressEventHandler(object sender, KeyPressEventArgs e);
     txtAmount.KeyPress += this.LoggingHandler;
     void LoggingHandler(object sender, EventArgs e) {}
+
+## Array Covariance
+
+The array co-variance rules permit a value of an array type A[] to be a reference to an instance of an array type B[], _provided an implicit reference conversion exists from B to A_. Because of these rules, when an array element of a reference-type is passed as a reference or output parameter, a **run-time check is required to ensure that the actual element type of the array is identical to that of the parameter**.
+The second invocation of F causes an ArrayTypeMismatchException to be thrown because the actual element type of b is string and not object. Array covariance specifically does not extend to arrays of value-types. For example, no conversion exists that permits an int[] to be treated as an object[].
+
+            // defines
+            static void F(ref object x) {}
+            static void G(ref DelegateParamBase x) { }
+
+            // tests
+            object[] a = new object[10];
+            object[] b = new string[10];
+
+            F(ref a[0]); // Ok 
+            try { F(ref b[1]); } catch (ArrayTypeMismatchException ex) { Console.WriteLine(ex.Message); }
+
+            DelegateParamBase[] baseArray = new DelegateParamBase[10];
+            DelegateParamBase[] specializedArray = new DelegateParam[10];
+
+            G(ref baseArray[7]); // Ok 
+            try { G(ref specializedArray[9]); }
+            catch (ArrayTypeMismatchException ex) { Console.WriteLine(ex.Message); }
+
