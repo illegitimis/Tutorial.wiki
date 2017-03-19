@@ -38,6 +38,6 @@ div, sidebar toggle visibility button, wrapped set of DOM elements
         }
     });
     
-on the css side `#sidebar.hide-sidebar {left: -250px;}` downside is tracking const values, and `#wrapper.hide-sidebar {margin-left: 0;}`. Can add a `transition: left ease .25s;` and `transition: margin-left ease .25s;`
+on the css side `#sidebar.hide-sidebar {left: -250px;}` downside is tracking const values, and `#wrapper.hide-sidebar {margin-left: 0;}`. Can add a `transition: left ease .25s;` and `transition: margin-left ease .25s;`. Also add vendor specifics. 
 
 [[Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
