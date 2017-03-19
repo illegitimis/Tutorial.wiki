@@ -1,3 +1,5 @@
+[[Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
+
     Course Overview         1m 46s
         Course Overview        1m 46s
     What Is ASP.NET Core?                52m 58s
@@ -127,4 +129,3 @@
         Summary        1m 22s
 
 
-[[Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
