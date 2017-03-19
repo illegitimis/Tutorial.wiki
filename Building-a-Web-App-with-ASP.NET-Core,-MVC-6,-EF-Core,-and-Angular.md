@@ -5,3 +5,4 @@
 + [[Course Overview|aspNetCoreMvc6EFCoreAngularIntro]]         
 + [[What Is ASP.NET Core?|aspNetCoreMvc6EFCoreAngularWhatIs]]  
 + [[HTML and CSS Basics|aspNetCoreMvc6EFCoreAngularHTMLandCSSBasics]]  
++ [[JavaScript|aspNetCoreMvc6EFCoreAngularJavaScript]]
