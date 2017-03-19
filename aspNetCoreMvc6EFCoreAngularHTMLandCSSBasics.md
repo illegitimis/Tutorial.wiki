@@ -21,3 +21,4 @@ create a sidebar and a wrapper div over main and footer
     #footer {bottom: 0; width: 100%;}
 
 
+[[(Go Back to Main) Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
