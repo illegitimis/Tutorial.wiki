@@ -8,4 +8,6 @@
 + [[JavaScript|aspNetCoreMvc6EFCoreAngularJavaScript]]
 + [[MVC6|aspNetCoreMvc6EFCoreAngularMvc6]]
 + [[Bootstrap|aspNetCoreMvc6EFCoreAngularBootstrap]]
++ [[Entity Framework Core 1.0|aspNetCoreMvc6EFCoreAngularEFCore1]]
+
 
