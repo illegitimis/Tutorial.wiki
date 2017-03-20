@@ -24,7 +24,8 @@ images inside sidebar div `#sidebar img {max-width: 50px;}`, instead provide a c
 
 active list items under menu are bold `.menu li {list-style-type: none;} .menu li.active {font-weight: bold;}`
 
-**the box model (todo)**
+**the box model**
+![](https://g7xpqg.by3302.livefilestore.com/y3mOEee-RY1i694_H7jb3vb-ErefywwjesKLjsz7w5TpwIA5bMJDNhhNsYXqA3IryvNaJ40UT73Wl8fEkVukICowLAIpx2W8tvg8qjA_yYnxN2aAbsS5e-B2SLax8E-MOjSqQarjrafF9nfj2NYgkTskCdTYnQcPUE3fmwZIi92Jag?width=612&height=347&cropmode=none)
 
 create a sidebar and a wrapper div over main and footer
 
