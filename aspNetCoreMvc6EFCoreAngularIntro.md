@@ -3,3 +3,5 @@
 ![](https://fpnjua.by3302.livefilestore.com/y3mKi3tB9cR_VhT8u70fc1Cry9u3ZDNZa9I6x78R5ThTSfRd-9s-z1o79XWkGSoKoUP80yJ0VS-_UHdXoM9S3pubHfn-t2rVH55oR8lGwsQQrqPX8vBuWNifOnamF-b8mRUYxwg60ZeHPL-8YZFdoZr5uDnhngJiZ49mQl7-ILHsVY?width=727&height=559&cropmode=none)
 
 ![](https://slclww.by3302.livefilestore.com/y3mXUoEFTWhhF27mk3OFfnr-w9BgW9ydGhphPz6V8XBoRaMsoDuKQla8MsPF69g2YKCN47OIJfkflRfO92KDT8WvudrTsafe1sIo_JUmV1Q5XpwRajxrPpaCrahuqxSiweZbbEkLEFYcJCwFKKhFA5BFvoIZkrFbaFHZoinEi2cdnU?width=627&height=565&cropmode=none)
+
+[[Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
