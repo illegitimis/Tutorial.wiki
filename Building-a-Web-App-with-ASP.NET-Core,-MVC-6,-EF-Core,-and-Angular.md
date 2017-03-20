@@ -6,3 +6,4 @@
 + [[What Is ASP.NET Core?|aspNetCoreMvc6EFCoreAngularWhatIs]]  
 + [[HTML and CSS Basics|aspNetCoreMvc6EFCoreAngularHTMLandCSSBasics]]  
 + [[JavaScript|aspNetCoreMvc6EFCoreAngularJavaScript]]
++ [[MVC6|aspNetCoreMvc6EFCoreAngularMvc6]]
