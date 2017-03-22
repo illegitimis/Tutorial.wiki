@@ -9,8 +9,7 @@
 + [[MVC6|aspNetCoreMvc6EFCoreAngularMvc6]]
 + [[Bootstrap|aspNetCoreMvc6EFCoreAngularBootstrap]]
 + [[Entity Framework Core 1.0|aspNetCoreMvc6EFCoreAngularEFCore1]]
-
-
++ [[Creating the API|aspNetCoreMvc6EFCoreAngularCreatingTheApi]]
 
 ***
 
