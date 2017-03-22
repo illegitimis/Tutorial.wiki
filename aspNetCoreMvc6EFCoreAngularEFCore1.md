@@ -15,4 +15,4 @@ alt+space opens up a console window. `dotnet ef migrations add InitialDatabase`.
 
 Repository. `services.AddScoped<WorldRepository, IWorldRepository>();`. Every time a custom context instance is used as a parameter, replace with the repository interface. `services.AddLogging()` and `ILoggerFactory.AddDebug(LogLevel.Information)`. In the controller constructor add `MS.Extentions.ILogger<TController>`.
 
-[[Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
+[[<<|Building a Web App with ASP.NET Core, MVC 6, EF Core, and Angular]]
