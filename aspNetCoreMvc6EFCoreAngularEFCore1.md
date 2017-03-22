@@ -2,6 +2,9 @@
 
 + build data access without the requirement on relational databases?
 + EF6 will work if you need maturity, work in progress
++ use migrations to build the db for you
++ seeding not built-in, but easily doable
++ repository pattern for testable data access
 
 Models folder has dtos, in comparison with the ViewModels folder. Code first, auto implemented property only classes. Use `ICollection` instead of read-only `IEnumerable` objects. Access to the db, derive from `EFCore.DbContext`. For entities, use `DbSet<TEntity>`. Add `services.AddDbContext<CustomContext>();` in `ConfigureServices`. Additional parameter for controller constructor is the db context. database provider must be configured, override `DbContext.OnConfiguring` by calling `base` and `optionsBuilder.UseSqlServer(_config["CS:CONN"]);`.
 
