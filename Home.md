@@ -8,7 +8,9 @@
 *  [[OS|OS]]
 *  [[Parallelism|Parallel]]
 *  [[REST|REST]]
+
 *  [[SQL|SQL]]
+*  [[SOA|SOA]]
 
 ***
 
