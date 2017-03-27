@@ -1,4 +1,4 @@
-+ [Microservices Architecture pluralsight](https://app.pluralsight.com/library/courses/microservices-architecture/table-of-contents)
+[Microservices Architecture pluralsight](https://app.pluralsight.com/library/courses/microservices-architecture/table-of-contents)
 
 ### services
 + services are **stateless**. No knowledge about previous requests is needed. All info about, customer, client type, previous interaction must be contained into the current request
