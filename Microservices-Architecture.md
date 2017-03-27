@@ -45,4 +45,7 @@ Sync or async? Both. RPC: distributed client server programs. vs Open protocols 
 **Registry and discovery**: host, port and version go to a svc registry db. Register on startup, deregister svc on failure, makes it self heal. Third party registration: man in he middle detects new instances and adds them to the svc registration database. _Client side discovery_: clients connect directly to that db or _Server side discovery_: a gateway or load balancer does the svc reg db queries.
 **Scaling**. How to scale up? Either create multiple instances of the same or add resources to existing. If cloud then PAAS handles automated or on demand scaling options. 
 **API gateway**: single point of entry into the SOA, manages caching and load balancing. Single interface to many services, routes to dynamic locations, may handle security or delegate to some security service or have some sort of security at each service level.
+
 ![](https://fpneua.by3302.livefilestore.com/y4mf9rb9J-3DSfOKD6Rd0TVKclfrIXbg1_WAvDt1GkXkbbJnLibsrf3e5PggEboGtdnJEAN9GumFG9surNClVL_msU9yQy0rX8m8jJCVl9g21P1ZArbOn8eaaVNnvTG8j1X2u0syXmBZ83FycclSdAp04-3UQlOh2xS9zx85pRXO1ULonXcr7PbM1mBOLMl37O85Js6KZVZIhG7nIpUk9XX4g?width=554&height=383&cropmode=none)
+
+[[<<|SOA]] 
