@@ -19,12 +19,11 @@
 + **autonomous**: a change in one microservice won't force a change in another, loose coupling oop fulfillment, honor contracts from one version to another, independently changeable & deployable. Async communication with events publishing, notify of completion. Focus on technology agnostic and not on client libraries. Fixed and agreed interfaces. Shared models, clear input and output. Avoid chatty services and sharing databases between services.
 ![](https://jxhseg.by3302.livefilestore.com/y4m31-GeEimCISRH6m4QhyUNx-s9P_cD7nIbw2MAP9BLXdtrKE-NXi-D1BdO5OMTmi8DOKyfvANcGM2Ilnb8VUBXKctakGrh9AHOUg6ZJFSA9zDJEhln1Dv6kWDFIZy2_oOEfM9qw4JJxj1TOwNHo0qSwYwGp5WzXUbBoFyz2yHwnbgYpYhn0JD3WUnZRNiZ6DYxskFYH7Su0W5oyrvaA03vA?width=744&height=318&cropmode=none)
 versioning and ownership. each teams owns and is reponsible to make autonomous, agree on contracts, maintain long term, communicate data and contract requirements. When breaking changes occur you could have concurrent versions, slowly negotiate migrations. Semantic versioning: major.minor.patch. Patch increase on defect, minor increase if backward compatible, major increase if contract change. ![](https://wowttq.by3302.livefilestore.com/y4ms4cJyQrdMXkzIba3FRP-QdDi_Cr8TseuGdEtHXgP1W0MU9OKxj6JYcsOyQ3sXzrLdEaZnxIhHomULUhvWqCRYdJ0u4fCWVS7YbPpPx7rUnYqdcVYVzZB9JsiQHPwsz1n0bjJ_dZvzz8MUiXaZcHPedDPlut-RZUg0iiOtbTK015v-kGBBdqUz00atmdw4XU-bKKLoDscmUglQRTDdhrwtw?width=446&height=337&cropmode=none)
-+ **business domain centric**: should represent a business function/domain. bounded context from ddd, identify boundaries or seams. responsive to business change.  
-+ **resilience**, embrace failure when it happens, degrading functionality or offering defaults. Network errors/unavailability, internet delays.
-+ **observable**: central monitoring, central logging. quick deployment requires feedback. data used for planning and scaling. see system health.
-+ **automation**: manual regression testing, integration feedback on check-in. CI/CD.
-
-
++ **business domain centric**: should represent a business function/domain. bounded context from ddd, identify boundaries or seams. responsive to business change. Identify business domains in a coarse manner. Review subgroups of business functions as areas, review benefits of splitting further. Fix incorrect boundaries by merging or splitting. 
+![](https://tcytqq.by3302.livefilestore.com/y4m9LtqiYH1URb0IGJlUooEKCuZH4ZAemUVjucYJZ024CuegKLCTgxTJWYQ-G4831UJIT9oe443FFH2MOxDm6ur4BaSMAgxtvjWeGA2cevugsafaVwE8SGe_gxFskLClfz3Dq7X9jETazX75voCvOe-xdqHoP1lAcxKwUCaDcJ_9wdp9yW1sBwfCiEYO_ISxyBdiwcrYuN0csMdEl--cTRs1A?width=968&height=341&cropmode=none)
++ **resilience**, embrace failure when it happens, **degrading functionality** or offering **defaults**. Network errors/unavailability, internet delays. Many moving parts, we can't have one bad downstream system influence the whole. Design must be done for _known failures_. Fail and recover fast, no impact for end user. Use timeouts for interconnected systems. Different thresholds for communication type, s2c or s2s. Handle network outages differently.
++ **observable**: quick deployment requires feedback. data used for planning and scaling. see system health. **central monitoring**: monitor cpu, host memory and disk usage in real time. expose some metrics: svc response times and timeouts, number of exceptions. you can expand to business data like no orders and average time from basket to timeout, collect and aggregate data, compare data across servers, trend visalisation and trigger alerts on some conditions. **central logging**: log means info/story, monitor means collecting metrics. When to log: startup/shutdown, code path milestones. What: requests, responses and decisions, timeouts, exceptions. Structured logging: level, date and time, **correlation id**, service name and instance. Strongly typed model and traceable distributed transactions. 
++ **automation**: manual regression testing, integration feedback on check-in. CI/CD. 
 
 ### monolith
 + all modules packed together, no division, tightly coupled, intertwined
@@ -36,3 +35,12 @@ versioning and ownership. each teams owns and is reponsible to make autonomous, 
 | **monolith** | ![](https://vbp2kg.by3302.livefilestore.com/y4maefbFKJEPiUaYXT-nqQiAKoLY2c-jo_T_Vyj5MUm-XuiO7kTlTqXi6J_SPh1bMzJYtF43vpBMVb8Mi2J0vF22hWZiSSENDJ0OPIM8HTPET7te4dmjPujLctCyd2WaRYZo6-PVea1pRtBGiKE5aO0F-nzHD68Lesmut-SLprhAGBL801u6nH1pMKrsZZsDrdXL5dqxbbwlxZBiJmOFGbu2w?width=849&height=595&cropmode=none) |
 | **microservice** | ![](https://uz5oia.by3302.livefilestore.com/y4mwpYOLH51_DGJjNMVJ_LjgFJxw_T4oxelkCQVgCAPYJcHReu4M4CMze0qhfr7DYtcbaL23Bg0YjbZcI4LjLVRAoBGUlLOk6T8fQQmSrll8j32Lw7cNQSjrlFv5gc_cqbqNC9ybP0IzArKRzkObl3g8qeY-1Cf57fy_VwcMLBiOGfTvBc1moE1NmJoeC1SmSPiEcwfkRrDYjhXJIX0Skokdw?width=740&height=530&cropmode=none) |
 
+### Microservices technology
+
+Sync or async? Both. RPC: distributed client server programs. vs Open protocols like REST/JSON, or Stomp? ATOM uses http to propagate events. message queuing protocol for async, decouples service and client, also publisher and subscriber since it's event based. Queue is another point of failure.
+
+![](https://6ebvoa.by3302.livefilestore.com/y4mSeeVFYRSCCPf8DeATPpm3crLyd23VzgCm5iillg2XuDOf-5niAf7UoRJ1GiqLdKwgKq8-ZgRn-IozdPyDU5G56SiMeWfJ5o5gCvAjMef_3P36tHEyKFLmbrY3Zb7ym2lhcBo5_j7K4LKUDSAYVmbinpkaI1FuaIoTc0-EGIvDldG39FhIQ77Jnyt4hRS-c4AH_HrbdVqxOYUOboXVcPbvA?width=1000&height=360&cropmode=none)
+
+Virtualization: PAAS with Azure/AWS/vSphere/Google Cloud.
+Containers: Docker/Rocker/Glassware. Do not run an entire OS, just minimal. Single service per container.
+Registry and discovery: host, port and version go to a svc registry db. Register on startup, deregister svc on failure, makes it self heal. Third party registration: man in he middle detects new instances and adds them to the svc registration database. Client side discovery: clients connect directly to that db or Server side discovery: a gateway or load balancer does the svc reg db queries.
