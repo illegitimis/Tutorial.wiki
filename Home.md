@@ -2,6 +2,7 @@
 
 *  [[ASP|ASP]]
 *  [[C#/.Net|csdotnet]]
+*  [[JavaScript|JS]]
 *  [[Messaging|Messaging]]
 *  [[Mongo|Mongo]]
 *  [[OOP|OOP]]
