@@ -1,3 +1,3 @@
 + [[AngularJS|AngularJS]]
 
-[[<<|JS]]
+[[<<|https://github.com/illegitimis/Tutorial/wiki]]
