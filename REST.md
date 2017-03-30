@@ -20,3 +20,8 @@
 + [Thoughts on RESTful API Design](http://restful-api-design.readthedocs.io/en/latest/), _Geert Jansen_, 2012
 + [_The Atom Publishing Protocol_ (RFC text)](https://tools.ietf.org/rfc/rfc5023.txt)  
 + [Registry of link relations](http://www.iana.org/assignments/link-relations/link-relations.xhtml)
+
+## COURSES
++ [_Web API Design_ by Wildermuth](https://onedrive.live.com/embed?cid=B3A4DB2490C51CCD&resid=B3A4DB2490C51CCD%21204889&authkey=AJdXhKx3Nh8gzvo&em=2)
+
+
