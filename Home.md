@@ -15,6 +15,7 @@
 ***
 
 *  [[Github doc reference|GithubDocs]]
+*  [[NuGet|NuGet]]
 
 
 
