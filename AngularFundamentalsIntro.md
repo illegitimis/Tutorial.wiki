@@ -40,3 +40,6 @@ In this course, you will see a lot of work done from the command line. Although 
 ### Summary
 
 In this module we started by taking a look at JavaScript MV* frameworks, some of the various options there, and how Angular fits into that world. Then we looked at some of the benefits of AngularJS such as it being forward thinking and very testable. After that we took a brief look at the application that we will be building throughout this course, the EventReg application.
+
+[[<<|Angular-Fundamentals]]
+[[<<|https://github.com/illegitimis/Tutorial/wiki/Angular-Fundamentals]]
