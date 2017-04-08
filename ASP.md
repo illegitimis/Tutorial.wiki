@@ -1,5 +1,5 @@
 ## Books
-- [**Professional ASP.NET MVC 5**](http://www.cs.unsyiah.ac.id/~frdaus/PenelusuranInformasi/File-Pdf/Professional%20ASP.NET%20MVC%205.pdf), _Jon Galloway, Brad Wilson, K. Scott Allen, David Matson_, 2014
+- [**Professional ASP.NET MVC 5**](http://www.cs.unsyiah.ac.id/~frdaus/PenelusuranInformasi/File-Pdf/Professional%20ASP.NET%20MVC%205.pdf), _Jon Galloway, Brad Wilson, K. Scott Allen, David Matson_, 2014. [Alternate](https://onedrive.live.com/embed?cid=B3A4DB2490C51CCD&resid=B3A4DB2490C51CCD%21204840&authkey=AFAbLiI_QLxxq2E&em=2)
 
 ## Technologies
 - [[OpenID Connect|OpenID Connect]]
