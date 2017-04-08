@@ -1,1 +1,1 @@
-[[Create new page|]]
+[[Home|https://github.com/illegitimis/Tutorial/wiki]] | [[Create new page|]]
