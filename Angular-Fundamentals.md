@@ -8,6 +8,8 @@
 
 ## TOC
 1. [[Intro|AngularFundamentalsIntro]]
+2. [[Controllers & Markup|AngularFundamentalsControllersMarkup]]
+
 
 
 
