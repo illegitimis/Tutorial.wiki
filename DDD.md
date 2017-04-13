@@ -1,5 +1,6 @@
 + [ TechEd Europe 2014: Architecting and Implementing Domain-Driven Design Patterns with Microsoft .NET](https://channel9.msdn.com/Events/TechEd/Europe/2014/DEV-B211)
 + [VaughnVernon/IDDD_Samples_NET](https://github.com/VaughnVernon/IDDD_Samples_NET)
++ [naa4e SDD](http://sddconf.com/brands/sdd/library/Architecting_Implementing_DDD_Patterns.pdf)
 + [Master's thesis, CS Department, University of Copenhagen, spring 2009, Domain-driven design in action: Designing an identity provider](http://www.diku.dk/forskning/performance-engineering/Klaus/speciale.pdf)
 
 + [DDD insights blog](http://effective-ddd.blogspot.ro/2015/12/strategic-domain-driven-design.html)
