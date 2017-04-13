@@ -2,6 +2,7 @@
 
 *  [[ASP|ASP]]
 *  [[C#/.Net|csdotnet]]
+*  [[Domain Driven Design|DDD]]
 *  [[JavaScript|JS]]
 *  [[Messaging|Messaging]]
 *  [[Mongo|Mongo]]
