@@ -1,7 +1,5 @@
 # SOLID Programming Principles 
 
-by Chris Jackson · September 4, 2009 
-
 The SOLID Principles of programming are a good set of rules to follow when you are designing and developing an object oriented application. 
 
 |   |                                 |                                                                                                                                                                                                                                                               |
@@ -13,3 +11,6 @@ The SOLID Principles of programming are a good set of rules to follow when you a
 | D |  [Dependency Inversion Principle](http://www.oodesign.com/dependency-inversion-principle.html) | High,level modules should not depend on low level modules, but instead both,should depend on abstractions.  Interfaces should be used as placeholders,and factory classes should be used to instantiate objects.  This causes,loose coupling between classes. |
 
 > From <http://www.cmjackson.net/2009/09/04/solid-programming-principles/> 
+
+
+[[<<|OOP]]
