@@ -1,0 +1,1 @@
++ [Code Complete: A Practical Handbook of Software Construction](https://1drv.ms/b/s!As0cxZAk26SzjMBqoNGGDAoyHrlKpQ), Development/Architect, Steve McConnell, 2004, 2ed		
