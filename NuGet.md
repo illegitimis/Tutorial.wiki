@@ -14,8 +14,8 @@
 | (pipe) `ft -AutoSize` | display tabular |
 | (pipe) `fl` | display list details |
 | `Find-Package jquery -AllVersions -ExactMatch` | (for NuGet 3.0 client or higher) Returns jquery package with all versions available from the package source. |
-| `Find-Package -Id ZeroMQ -AllVersions | Select-Object ID, Version, Description, DownloadCount | Sort-Object -Descending -Property DownloadCount` | detailed relevant package search |
-| uncheck 'Allow NuGet to download missing packages during build.' | To prevent NuGet from restoring packages during build, open the Visual Studio Options dialog, click on the Package Manager node |
+| <code>Find-Package -Id ZeroMQ -AllVersions &#124; Select-Object ID, Version, Description, DownloadCount &#124; Sort-Object -Descending -Property DownloadCount</code> | detailed relevant package search |
+| uncheck '_Allow NuGet to download missing packages during build._' | To prevent NuGet from restoring packages during build, open the Visual Studio Options dialog, click on the Package Manager node |
 | `Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform` `Install-Package Microsoft.Net.Compilers` | c# 6.0 |
 | `Install-package NUnit -Version 2.6.4` `Install-package NUnitTestAdapter -Version 2.0.0` | NUnit inside MSTest |
 
