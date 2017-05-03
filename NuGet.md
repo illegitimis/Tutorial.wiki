@@ -1,4 +1,7 @@
-# NuGet
+- [Local feeds](https://docs.microsoft.com/ro-ro/nuget/hosting-packages/local-feeds)
+- [host own nuget](https://docs.microsoft.com/ro-ro/nuget/hosting-packages/overview)
+- [Creating a local Nuget cache/repository](https://joshilewis.wordpress.com/2012/01/13/creating-a-local-nuget-cacherepository/)
+- [Local package sources](http://stackoverflow.com/questions/28592693/adding-nuget-package-sources-to-visual-studio-by-script) 
 
 |  |  |
 |------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -16,8 +19,5 @@
 | `Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform` `Install-Package Microsoft.Net.Compilers` | c# 6.0 |
 | `Install-package NUnit -Version 2.6.4` `Install-package NUnitTestAdapter -Version 2.0.0` | NUnit inside MSTest |
 
-- [Local feeds](https://docs.microsoft.com/ro-ro/nuget/hosting-packages/local-feeds)
-- [host own nuget](https://docs.microsoft.com/ro-ro/nuget/hosting-packages/overview)
-- [Creating a local Nuget cache/repository](https://joshilewis.wordpress.com/2012/01/13/creating-a-local-nuget-cacherepository/)
 
 [<<](https://github.com/illegitimis/Tutorial/wiki)
