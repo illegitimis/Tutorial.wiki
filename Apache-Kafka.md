@@ -1,6 +1,12 @@
 # Apache Kafka
 
+[_Getting Started with Apache Kafka_ by _Ryan Plant_ on PLuralsight](https://app.pluralsight.com/library/courses/apache-kafka-getting-started/table-of-contents)
+
 ## .Net clients
+[List maintained by Apache](https://cwiki.apache.org/confluence/display/KAFKA/Clients#Clients-.NET)
+
+`find-package kafka | Select-Object ID, Version, Description, DownloadCount | Sort-Object -Descending -Property DownloadCount | fl`
+
 **[ExactTargetDev/kafka-net](https://github.com/ExactTargetDev/kafka-net)**
 This is a .NET implementation of a client for Kafka using C# for Kafka 0.8. It provides for an implementation that covers most basic functionalities to include a simple Producer and Consumer.
 
