@@ -23,7 +23,8 @@
 + [Registry of link relations](http://www.iana.org/assignments/link-relations/link-relations.xhtml)
 
 ## COURSES
-+ [_Web API Design_ by Wildermuth](https://onedrive.live.com/embed?cid=B3A4DB2490C51CCD&resid=B3A4DB2490C51CCD%21204889&authkey=AJdXhKx3Nh8gzvo&em=2)
++ _Web API Design_ by Wildermuth [slides](https://onedrive.live.com/embed?cid=B3A4DB2490C51CCD&resid=B3A4DB2490C51CCD%21204889&authkey=AJdXhKx3Nh8gzvo&em=2), course [link](https://app.pluralsight.com/library/courses/web-api-design/table-of-contents)
++ _Implementing an API in ASP.NET Web API_ by Shawn Wildermuth on [Pluralsight](https://app.pluralsight.com/library/courses/implementing-restful-aspdotnet-web-api/)
 
 
 [<<](https://github.com/illegitimis/Tutorial/wiki/)
