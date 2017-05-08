@@ -9,3 +9,4 @@
 + [ASP MVC OAuth 2.0 guide](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth#web-applications-aspnet-mvc)
 + [C# DOCS](https://developers.google.com/resources/api-libraries/documentation/sheets/v4/csharp/latest/)
 + [apps-script guides rest quickstart dotnet](https://developers.google.com/apps-script/guides/rest/quickstart/dotnet)
++ [Drive.v3 home](https://developers.google.com/drive/v3/web/about-sdk)
