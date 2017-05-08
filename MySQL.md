@@ -1,0 +1,5 @@
+- [MySQL Installer](https://dev.mysql.com/downloads/installer/)
+- [.NET Connector](https://dev.mysql.com/downloads/connector/net/)
+- [MySQL NuGet packages](https://www.nuget.org/profiles/MySQL/)
+- [MySQL for Visual Studio](https://www.mysql.com/why-mysql/windows/visualstudio/)
+- [install world_x sample db](https://dev.mysql.com/doc/world-setup/en/world-setup-installation.html)
