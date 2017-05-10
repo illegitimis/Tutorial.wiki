@@ -19,5 +19,5 @@
 + [SQL Server fn_dblog() Function Details](https://logicalread.com/sql-server-dbcc-log-command-tl01/#.WRMDS9wlGCo)
 + [Undocumented function – fn_dblog](https://raresql.com/2013/04/15/sql-server-undocumented-function-fn_dblog/)
 + [Read a SQL Server transaction log](https://solutioncenter.apexsql.com/read-a-sql-server-transaction-log/)
-+ [http://killspid.blogspot.ro/2006/07/using-fndblog.html](Using fn_dblog)
++ [Using fn_dblog](http://killspid.blogspot.ro/2006/07/using-fndblog.html)
 + [Working with DBCC LOG Command In SQL Server](http://www.sqlmvp.org/dbcc-log-command-in-sql-server/)
