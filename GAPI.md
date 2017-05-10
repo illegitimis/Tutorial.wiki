@@ -10,3 +10,8 @@
 + [C# DOCS](https://developers.google.com/resources/api-libraries/documentation/sheets/v4/csharp/latest/)
 + [apps-script guides rest quickstart dotnet](https://developers.google.com/apps-script/guides/rest/quickstart/dotnet)
 + [Drive.v3 home](https://developers.google.com/drive/v3/web/about-sdk)
+
+* [Sheetsu test sheet](https://docs.google.com/spreadsheets/d/1WTwXrh2ZDXmXATZlQIuapdv4ldyhJGZg7LX8GlzPdZw/edit#gid=0)
+* [Sheetsu api sample](https://sheetsu.com/apis/v1.0/020b2c0f)
+* [Sheetsu docs](https://docs.sheetsu.com/)
+
