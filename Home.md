@@ -2,6 +2,7 @@
 
 *  [[ASP|ASP]]
 *  [[C#/.Net|csdotnet]]
+*  [[Continuous Delivery|CD]]
 *  [[Domain Driven Design|DDD]]
 *  [[JavaScript|JS]]
 *  [[Messaging|Messaging]]
