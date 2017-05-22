@@ -3,3 +3,5 @@
 - end-to-end process of developing and releasing software is often long and cumbersome, it involves many people, departments and obstacles
 
 ![maturity model](https://cdn.infoq.com/statics_s2_20170516-0317u5/resource/articles/Continuous-Delivery-Maturity-Model/en/resources/fig1large.jpg)
+
+white paper [continuous-delivery-maturity-model](https://developer.ibm.com/urbancode/docs/continuous-delivery-maturity-model/), 2014
