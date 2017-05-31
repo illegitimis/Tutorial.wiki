@@ -25,7 +25,7 @@ from the bash shell, run node, serve a static file
 server.sh
 ```
 
-iis, physical path is $PathToDemo/app
+**iis**, physical path: $PathToDemo/app, site name: DemoApp, port: 8080. When started, uris `http://localhost:8080/img/profile.jpg` and `http://localhost:8080/img/angularjs-logo.png` should display images.
 
 ## Scope
 
