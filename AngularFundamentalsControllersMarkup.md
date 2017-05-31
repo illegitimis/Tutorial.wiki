@@ -33,9 +33,13 @@ We can't talk about controllers without talking about scope. So let's look at th
 
 ## Controllers
 
-EventDetails.html
-1. Add inside `head` css for bootstrap and app.css
+**EventDetails.html**
+1. Add inside `head` css for bootstrap and app
+````htm
+<link rel="stylesheet" href="/css/bootstrap.min.css" />
+<link rel="stylesheet" href="/css/app.css" />
+````
 2. Add a `<div class="container">` directly to `body`
 3. Add the event controller as `<div ng-controller="EventController">`
 4. Add all necessary scripts to the end of body including `<script src="/js/controllers/EventController.js"></script>`
-5. 
+5. Angular ref `<script src="/lib/angular/angular.js"></script>`
