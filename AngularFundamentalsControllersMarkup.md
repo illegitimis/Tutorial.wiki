@@ -48,3 +48,6 @@ We can't talk about controllers without talking about scope. So let's look at th
 **EventController.js** 
 1. inside `{{ }}` evaluation. double curly brace
 2. `$scope.upVoteSession = function(session) { session.upVoteCount++; };`
+
+
+[[<<|Angular-Fundamentals]]
