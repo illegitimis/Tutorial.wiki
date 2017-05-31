@@ -43,3 +43,8 @@ We can't talk about controllers without talking about scope. So let's look at th
 3. Add the event controller as `<div ng-controller="EventController">`
 4. Add all necessary scripts to the end of body including `<script src="/js/controllers/EventController.js"></script>`
 5. Angular ref `<script src="/lib/angular/angular.js"></script>`
+6. `img ng-src`, `li ng-repeat="s in main.sessions"`, `ng-click`
+
+**EventController.js** 
+1. inside `{{ }}` evaluation
+2. $scope.upVoteSession = function(session) { session.upVoteCount++; }
