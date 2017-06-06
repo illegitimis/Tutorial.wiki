@@ -67,4 +67,22 @@ ng-model required if ng-change present
 
 In the controller, add `$scope.buttonDisabled = true;` and in the view `<button class="btn" ng-disabled="buttonDisabled">Disabled</button>`
 
+## Filters
+`{{ expression | filter }}`
+built-in: uppercase, lowercase, for instance `<h3>{{event.name | uppercase}}</h3>`
+number & currency `<div>{{3.14132453 | number:2}}</div>`
+date: `<div>{{jsdate | date:'mediumDate'}}</div>`
+
+````html
+<li ng-repeat "session in event.sessions | orderBy:sortorder | limitTo:2 | filter:query">
+````
+
+two-way binding
+ng-model works with input, select and textarea. `<input type="text" ng-model="object.container.property" />`.
+A property that does not exist will be created automatically on the scope.
+
+## Validation
+The `required` attribute on a html element bound with `ng-model`. You can validate against a regular expression with `ng-pattern`.
+
+
 [[<<|Angular-Fundamentals]]
