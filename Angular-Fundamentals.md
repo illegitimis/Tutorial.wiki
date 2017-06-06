@@ -9,7 +9,7 @@
 ## TOC
 1. [[Intro|AngularFundamentalsIntro]]
 2. [[Controllers & Markup|AngularFundamentalsControllersMarkup]]
-
+3. [[Creating & Using Angular Services|AngularFundamentalsServices]]
 
 
 
