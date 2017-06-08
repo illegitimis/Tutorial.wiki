@@ -1,4 +1,5 @@
-[ECMAScript6 features comparison](http://es6-features.org)
++ [ECMAScript6 features comparison](http://es6-features.org)
++ [Wizards wizard](https://github.com/danielfigueiredo/wizards-wizard) A wizard to build a wizard. Demo application for integrating forms and redux, as showcased @ ng-conf 2017 duing FormControl Freaks: Redux Edition.
 
 **diff es6 vs es5 unicorn**
 
