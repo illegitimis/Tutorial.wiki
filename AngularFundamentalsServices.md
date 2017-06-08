@@ -12,7 +12,7 @@
 ![](https://gonhua.by3302.livefilestore.com/y4mVAD0zWAKIE_dUnvzChzwjJGmZ9YmB6iUPjBDKI5KQKGekWR4rotfGZiQhQhLQa0HrCYMb7G0Wfm-dJjYNnlTZoex9A2pqyyYyMtIs5Z361lOP70M20x19s-rGn1gL5lXHB9lcwy66gSU621CNUlM424fmQURCbzaN3bVdK4lJXDEHW9avMx321T81NQRcAUMYx3ZbTU0--m1onjRyXaMYg?width=256&height=201&cropmode=none)
 
 ### $http
-good for non-restful calls
+good for non-restful calls, **raw**, _regardless of endpoint type_
 
 **EventData.js**
 ````js
@@ -88,11 +88,9 @@ eventsApp.controller('EditEventController',
 ````
 
 ### $resource
-good for restful web apis
+good for **restful** web apis
 include reference to `angular-resource.js`.
-add to `app.js` the module ``
-
-_.\app\js\services\EventData.js_
+add to `app.js` the module _.\app\js\services\EventData.js_
 ````js
 eventsApp.factory('eventData', function($resource) {
     var resource = $resource('/data/event/:id', {id:'@id'}, {"getAll": {method: "GET", isArray: true, params: {something: "foo"}}});
