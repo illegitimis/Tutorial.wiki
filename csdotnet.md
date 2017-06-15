@@ -14,4 +14,4 @@
 - [[Lambdas|csdotnetLambdas]]
 - [[Managed C++, C++/CLI|csdotnetManagedCppCLI]]
 
- 
+[[<<|https://github.com/illegitimis/Tutorial/wiki]] 
