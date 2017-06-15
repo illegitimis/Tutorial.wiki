@@ -19,3 +19,5 @@
 ## mediawiki
 + [Supported MediaWiki formats](https://help.github.com/articles/supported-mediawiki-formats/)
 + [mediawiki Formatting](https://www.mediawiki.org/wiki/Help:Formatting)
+
+[[<<|https://github.com/illegitimis/Tutorial/wiki]]
