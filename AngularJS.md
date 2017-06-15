@@ -14,5 +14,6 @@
 - [latest angular docs](https://angular.io/docs/ts/latest/)
 - [[Angular2 notes|Angular2 notes]]
 - [[Angular4 notes|Angular4 notes]]
+- [[Angular University all lessons|https://angular-university.io/all-lessons]]
 
 [[<<|JS]]
