@@ -13,6 +13,6 @@
 - [jmcunningham/AngularJS2-Learning](https://github.com/jmcunningham/AngularJS2-Learning)
 - [latest angular docs](https://angular.io/docs/ts/latest/)
 - [[Angular2 notes|Angular2 notes]]
-
+- [[Angular4 notes|Angular4 notes]]
 
 [[<<|JS]]
